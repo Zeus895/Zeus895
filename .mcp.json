@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pintaste": {
+      "command": "npx",
+      "args": ["-y", "-p", "pintaste", "pintaste-mcp"]
+    }
+  }
+}
